@@ -9,9 +9,10 @@ const f = (...n) => n.map(i => `img/fotos/${String(i).padStart(2, '0')}.jpg`);
 
 const CATALOGO_INICIAL = [
   { id: 'bb-gold-dots',       nombre: 'Gold Dots',          marca: 'Billabong',  color: 'Negro y dorado',      fotos: f(0, 13, 16, 11) },
-  { id: 'bb-pinstripe-azul',  nombre: 'Pinstripe',          marca: 'Billabong',  color: 'Azul marino rayado',  fotos: f(3, 4, 5, 6) },
+  { id: 'bb-pinstripe-azul',  nombre: 'Pinstripe',          marca: 'Billabong',  color: 'Azul marino rayado',  fotos: f(3, 4, 5) },
   { id: 'bb-pinstripe-rojo',  nombre: 'Pinstripe Red',      marca: 'Billabong',  color: 'Rojo rayado',         fotos: f(12, 7, 8, 9) },
-  { id: 'bb-dots-gris',       nombre: 'Dots',               marca: 'Billabong',  color: 'Gris',                fotos: f(10, 19, 20, 1, 2, 24) },
+  { id: 'bb-pinstripe-negro', nombre: 'Pinstripe Black',    marca: 'Billabong',  color: 'Negro rayado',        fotos: f(6, 2) },
+  { id: 'bb-dots-gris',       nombre: 'Dots',               marca: 'Billabong',  color: 'Gris',                fotos: f(10, 19, 20, 1, 24) },
   { id: 'bb-x',               nombre: 'X Gold',             marca: 'Billabong',  color: 'Negro',               fotos: f(22, 46) },
   { id: 'bb-lines',           nombre: 'Lines',              marca: 'Billabong',  color: 'Negro con líneas',    fotos: f(14, 15) },
   { id: 'bb-azul',            nombre: 'Electric Blue',      marca: 'Billabong',  color: 'Azul francia',        fotos: f(40, 21, 17, 18, 41) },
